@@ -7,9 +7,9 @@
 #include <ESP8266WiFi.h>
 #include <BlynkSimpleEsp8266.h>
 
-char auth[] = "xHFxPX9Z0HhtSe5eCmlIqi7T3iClFr_W";
-char ssid[] = "ROBOT";
-char pass[] = "ROBOT123";
+char auth[] = "YOUR_AUTH_TOKEN";
+char ssid[] = "YOUR_WIFI_SSID";
+char pass[] = "YOUR_WIFI_PASSWORD";
 
 int relay1 = 14; 
 int relay2 = 12;
