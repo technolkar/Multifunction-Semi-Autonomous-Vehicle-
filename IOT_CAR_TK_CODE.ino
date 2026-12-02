@@ -1,3 +1,30 @@
+// =====================================================================
+// Multifunction Semi-Autonomous Vehicle - IoT drive mode (NodeMCU + Blynk)
+// ---------------------------------------------------------------------
+// Board:    NodeMCU ESP8266
+// Drive:    4-channel relay module, active-LOW (LOW = on, HIGH = off;
+//           all relays start OFF)
+// Serial:   9600 baud
+//
+// Relay pins (as defined below):
+//   relay1  GPIO14 / D5      relay3  GPIO13 / D7
+//   relay2  GPIO12 / D6      relay4  GPIO15 / D8
+//
+// Blynk virtual pins (hold-to-move buttons):
+//   V0  forward   -> relay1 + relay3
+//   V1  backward  -> relay2 + relay4
+//   V2  right     -> relay1 + relay4
+//   V3  left      -> relay2 + relay3
+//   Releasing a button switches its two relays off again.
+//
+// The line-following / obstacle mode is in LINE_FOLLOWING_WITH_OBSTACLE.ino.
+//
+// Before uploading: set your own BLYNK_TEMPLATE_ID / NAME,
+// YOUR_AUTH_TOKEN, YOUR_WIFI_SSID and YOUR_WIFI_PASSWORD below.
+//
+// Author: Technolokar (Ajay Arjun Mannolkar)
+// =====================================================================
+
 //This code is written to control the four wheel drive system using the relay module Check-out the wiring before using this code.
 
 #define BLYNK_TEMPLATE_ID "TMPLlKf684b_"
